@@ -177,8 +177,12 @@
          "active" dot = current course; "done" dots = completed steps -->
     <section class="edu-section">
       <div class="edu-inner">
-        <span class="section-label fade-up">Education</span>
-        <h2 class="fade-up">My learning journey</h2>
+        <!-- Final deployment: one fade-up wrapper so WAVE doesn't read the
+             label and heading as see-through text before they animate in -->
+        <div class="fade-up">
+          <span class="section-label">Education</span>
+          <h2>My learning journey</h2>
+        </div>
 
         <div class="timeline">
 
