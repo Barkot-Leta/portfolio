@@ -1,0 +1,77 @@
+=== MASTER CITATIONS: Barkot Leta, ITE 170 Multimedia Capstone ===
+Covers all five pages: Home, About, Projects, Multimedia and Contact.
+
+ALL PAGES
+---------
+AI-assisted code: Made with Claude (Anthropic), November and December 2026.
+  Each HTML and CSS file has a comment at the top or above the AI-helped part.
+Fonts: Inter and Poppins from Google Fonts, https://fonts.google.com
+  (SIL Open Font License).
+Icons: Phosphor Icons, https://phosphoricons.com (MIT License).
+images/favicon.svg (browser tab icon): made with Claude (Anthropic), December 10, 2026.
+
+HOME PAGE (index.html, css/index.css)
+-------------------------------------
+AI-assisted code: Made with Claude (Anthropic), November 15, 2026.
+
+images/hero-1.jpg, hero-2.jpg, hero-3.jpg: made with Google Gemini (AI) from my own prompts.
+images/feature-video.jpg: title screen of my own capstone video. The intro clip
+  was made with Canva Magic Media (AI) from my own prompt.
+images/card-multimedia.jpg: closing screen of my own capstone video. The outro
+  clip was made with Canva Magic Media (AI) from my own prompt.
+images/feature-poster.jpg: my own poster made in Canva, plus my Canva Design School certificate.
+images/card-projects.jpg: frame from my own capstone video (phone mockup from Canva).
+images/card-about.jpg: my own selfie.
+
+ABOUT PAGE (about.html, css/about.css)
+--------------------------------------
+AI-assisted code: Made with Claude (Anthropic), November 20, 2026.
+
+images/card-about.jpg (profile photo): my own selfie.
+images/card-projects.jpg (page banner): frame from my own capstone video.
+
+PROJECTS PAGE (projects.html, css/projects.css)
+-----------------------------------------------
+AI-assisted code: Made with Claude (Anthropic), November 24, 2026.
+
+images/project-poster.png: my own IT Help Desk Quick Tips poster, made in Canva.
+images/poster-before-after.jpg: my first and final poster versions side by side
+  (both my own work in Canva). Claude put the two versions together into one image.
+images/project-midterm.jpg: my own Taco Loco grand opening graphic (my midterm),
+  made in Canva. Taco photo inside it: AI-generated with Canva Magic Media
+  from my own prompt.
+images/canva-cert-essentials.jpg, canva-cert-visual-suite.jpg,
+  canva-cert-scroll-stopping.jpg and the PDFs in certificates/: my own
+  certificates from Canva Design School (Aug 30, Sep 4 and Sep 15, 2026).
+images/card-projects.jpg (page banner): frame from my own capstone video.
+
+MULTIMEDIA PAGE (multimedia.html, css/multimedia.css)
+-----------------------------------------------------
+AI-assisted code: Made with Claude (Anthropic), November 30, 2026.
+
+media/my-video.mp4: my own ITE 170 capstone showcase video (Leta_capstone.mp4),
+  made in Canva. Intro and outro clips: AI-generated with Canva Magic Media from
+  my own prompts. Music in the video: AI-generated with Soundraw (Canva app).
+images/video-poster.jpg: a still frame from my own video.
+Song: my song "Slow Is Still Improving," made with Suno (AI), embedded from
+  https://suno.com/song/5a0867d0-d9a6-4f15-b8f0-fcdcda5f3ce5
+  (Suno free plan would not allow an MP3 download).
+  Lyrics drafted with Claude (AI) and edited by me.
+images/song-cover.jpg: my own photo of my rock cycle notes, with the title added by Claude.
+images/gallery/ (all 7 photos): my own photos, taken on my iPhone in 2026.
+images/card-multimedia.jpg (page banner): made with Canva Magic Media (AI) from my own prompts.
+
+CONTACT PAGE (contact.html, css/contact.css)
+--------------------------------------------
+AI-assisted code: Made with Claude (Anthropic), December 1, 2026.
+
+images/contact-hero.jpg: my own photo of my Home Depot shirt (cropped from
+  images/gallery/work-flatlay.jpg), taken on my iPhone in 2026.
+Contact form: sends through Formspree, https://formspree.io
+LinkedIn link: my own profile.
+
+FINAL DEPLOYMENT
+----------------
+AI-assisted code: Made with Claude (Anthropic), December 10, 2026.
+  Added Google Fonts to all five pages, darkened the brand blue so it passes
+  4.5:1 contrast, added the tab icon and put the site online.
